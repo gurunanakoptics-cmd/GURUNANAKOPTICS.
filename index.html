@@ -1,67 +1,124 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Guru Nanak Optics — Karnal</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guru Nanak Optics - Karnal</title>
+
   <style>
-    body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#f7fbff;color:#222}
-    header{background:#0a3d62;color:#fff;padding:26px;text-align:center}
-    nav{display:flex;justify-content:center;gap:16px;padding:12px;background:#134f82;color:#fff}
-    nav a{color:#fff;text-decoration:none;font-weight:600}
-    .hero{padding:48px 16px;text-align:center;background:linear-gradient(90deg,#0a3d62,#1e5799);color:#fff}
-    .wrap{max-width:980px;margin:28px auto;padding:0 16px}
-    .cards{display:flex;flex-wrap:wrap;gap:18px;justify-content:center}
-    .card{background:#fff;padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(15,30,50,0.06);width:280px}
-    footer{background:#0a3d62;color:#fff;padding:18px;text-align:center;margin-top:30px}
-    @media(max-width:640px){.cards{flex-direction:column;align-items:center}}
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f3f6fa; }
+    header { background: #0a3d62; padding: 30px; color: #fff; text-align: center; }
+    nav { background: #134f82; padding: 12px; text-align: center; }
+    nav a { color: #fff; margin: 0 20px; text-decoration: none; font-weight: bold; }
+
+    .hero {
+      background: linear-gradient(to right, #0a3d62, #1e5799);
+      height: 320px;
+      display: flex; align-items: center; justify-content: center;
+      color: #fff; font-size: 2.2rem; font-weight: bold; text-align: center;
+      padding: 20px;
+    }
+
+    .section { padding: 50px 20px; text-align: center; }
+    .services, .gallery { display: flex; justify-content: center; flex-wrap: wrap; gap: 25px; }
+
+    .card {
+      background: #fff; padding: 25px; border-radius: 15px; width: 300px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    }
+
+    .gallery img {
+      width: 260px; height: 180px; border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+      object-fit: cover;
+    }
+
+    .whatsapp-btn {
+      position: fixed; bottom: 20px; right: 20px;
+      background: #25d366; color: white; padding: 15px 18px;
+      border-radius: 50%; font-size: 24px; text-decoration: none;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    footer {
+      padding: 25px; background: #0a3d62; color: #fff;
+      text-align: center; margin-top: 20px;
+    }
   </style>
 </head>
+
 <body>
+
   <header>
-    <h1>Guru Nanak Optics</h1>
-    <div>Free Eye Test • Ready Glasses • Student Discounts</div>
+    <h1>Guru Nanak Optics - Karnal</h1>
+    <p>Free Eye Test • Immediate Glasses • Student Discounts</p>
   </header>
 
   <nav>
     <a href="#services">Services</a>
     <a href="#gallery">Gallery</a>
+    <a href="#about">About</a>
     <a href="#contact">Contact</a>
   </nav>
 
-  <div class="hero">
-    <h2>Your Vision, Our Priority</h2>
-    <p>Expert eye care and stylish frames in Karnal</p>
-  </div>
+  <div class="hero">Your Vision, Our Priority</div>
 
-  <main class="wrap">
-    <section id="services">
-      <h3>Our Services</h3>
-      <div class="cards">
-        <div class="card"><h4>Free Eye Test</h4><p>Accurate eye check-ups by experienced optometrists.</p></div>
-        <div class="card"><h4>Immediate Glasses</h4><p>Fast turnaround so you leave with vision corrected.</p></div>
-        <div class="card"><h4>Student Discounts</h4><p>Special rates for students on frames & lenses.</p></div>
+  <section class="section" id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Free Eye Test</h3>
+        <p>Accurate eye check-ups done by professionals.</p>
       </div>
-    </section>
-
-    <section id="gallery" style="margin-top:22px">
-      <h3>Sample Frames</h3>
-      <div class="cards">
-        <div class="card">Frame 1 (Add your photo)</div>
-        <div class="card">Frame 2 (Add your photo)</div>
-        <div class="card">Frame 3 (Add your photo)</div>
+      <div class="card">
+        <h3>Immediate Glasses</h3>
+        <p>Get your spectacles made instantly with fast service.</p>
       </div>
-    </section>
+      <div class="card">
+        <h3>Student Discounts</h3>
+        <p>Special prices for students on all frames and lenses.</p>
+      </div>
+    </div>
+  </section>
 
-    <section id="contact" style="margin-top:22px">
-      <h3>Contact</h3>
-      <p>Guru Nanak Optics, Karnal</p>
-      <p>Phone: +91 98765 43210</p>
-      <p>Timings: 10:00 AM — 8:00 PM</p>
-      <p><a href="https://wa.me/919876543210">Message on WhatsApp</a></p>
-    </section>
-  </main>
+  <section class="section" id="gallery">
+    <h2>Our Collection</h2>
+    <div class="gallery">
+      <img src="https://via.placeholder.com/260x180" alt="Frame 1">
+      <img src="https://via.placeholder.com/260x180" alt="Frame 2">
+      <img src="https://via.placeholder.com/260x180" alt="Frame 3">
+      <img src="https://via.placeholder.com/260x180" alt="Frame 4">
+    </div>
+  </section>
 
-  <footer>© 2025 Guru Nanak Optics</footer>
+  <section class="section" id="about">
+    <h2>About Guru Nanak Optics</h2>
+    <p>We provide premium-quality frames, lenses, sunglasses and optical services with trust and affordability.</p>
+    <p>With years of experience, we focus on delivering accurate vision and stylish eyewear.</p>
+  </section>
+
+  <section class="section" id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Near Your Location, Karnal</p>
+
+    <!-- UPDATED NUMBER -->
+    <p>📞 +91 77770 72880</p>
+
+    <p>🕒 Timings: 10:00 AM – 8:00 PM (All Days)</p>
+    <p><a href="https://instagram.com/gurunanakoptics" target="_blank">Follow on Instagram</a></p>
+
+    <iframe
+      src="https://maps.google.com/maps?q=Karnal&t=&z=13&ie=UTF8&iwloc=&output=embed"
+      width="90%" height="300" style="border:0; border-radius: 10px; margin-top: 20px;">
+    </iframe>
+  </section>
+
+  <footer>
+    © 2025 Guru Nanak Optics | All Rights Reserved
+  </footer>
+
+  <!-- UPDATED WHATSAPP NUMBER -->
+  <a href="https://wa.me/917777072880" class="whatsapp-btn">💬</a>
+
 </body>
 </html>
